@@ -1,0 +1,6276 @@
+{
+  "students": [
+    {
+      "student": {
+        "seat_no": "7058701",
+        "name": "Pal Deepak Rakesh Sunita",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 6.45,
+        "total_credits": 20,
+        "total_credit_points": 129
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 66,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 53,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 43,
+          "final_grade": "D",
+          "credit_points": 12
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 42,
+          "final_grade": "D",
+          "credit_points": 12
+        },
+        {
+          "course_code": "USCS5051",
+          "subject_name": "Project Management",
+          "credits": 2,
+          "total_marks": 40,
+          "final_grade": "D",
+          "credit_points": 8
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058709",
+        "name": "Agandsurve Urvi Ujwal Deepali",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 5.25,
+        "total_credits": 20,
+        "total_credit_points": 105
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 43,
+          "final_grade": "D",
+          "credit_points": 12
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 47,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 46,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 44,
+          "final_grade": "D",
+          "credit_points": 12
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 40,
+          "final_grade": "D",
+          "credit_points": 8
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058710",
+        "name": "Ahire Apeksha Mahendra Pratibha",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.9,
+        "total_credits": 20,
+        "total_credit_points": 178
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 63,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 67,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 85,
+          "final_grade": "O",
+          "credit_points": 30
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 80,
+          "final_grade": "O",
+          "credit_points": 30
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 50,
+          "final_grade": "B",
+          "credit_points": 12
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058711",
+        "name": "Ansari Anwar Mobin Ahmed Nazma Khatu",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.45,
+        "total_credits": 20,
+        "total_credit_points": 149
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 53,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 56,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 62,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 65,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 53,
+          "final_grade": "B",
+          "credit_points": 12
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058712",
+        "name": "Bhosale Chaitanya Bhausaheb Rupam",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.6,
+        "total_credits": 20,
+        "total_credit_points": 152
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 58,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 58,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 59,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 59,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 51,
+          "final_grade": "B",
+          "credit_points": 12
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058713",
+        "name": "Bobale Shravani Vijay Priti",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.95,
+        "total_credits": 20,
+        "total_credit_points": 159
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 74,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 61,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 69,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 65,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 52,
+          "final_grade": "B",
+          "credit_points": 12
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058714",
+        "name": "Bobhate Anushka Uttam Asmita",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.2,
+        "total_credits": 20,
+        "total_credit_points": 144
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 63,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 67,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 52,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 44,
+          "final_grade": "D",
+          "credit_points": 12
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 43,
+          "final_grade": "D",
+          "credit_points": 8
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058715",
+        "name": "Borate Raj Sukumar Meena",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.05,
+        "total_credits": 20,
+        "total_credit_points": 161
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 61,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 62,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 65,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 70,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 56,
+          "final_grade": "B+",
+          "credit_points": 14
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058716",
+        "name": "Chindam Shreya Ramesh Swapna",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.4,
+        "total_credits": 20,
+        "total_credit_points": 168
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 59,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 68,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 73,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 68,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 60,
+          "final_grade": "A",
+          "credit_points": 16
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058717",
+        "name": "Dakwe Vrushabh Ravindra Archana",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 6.65,
+        "total_credits": 20,
+        "total_credit_points": 133
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 57,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 57,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 55,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 43,
+          "final_grade": "D",
+          "credit_points": 12
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 47,
+          "final_grade": "C",
+          "credit_points": 10
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058718",
+        "name": "Dhole Bhavesh Shirish Manisha",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 6.6,
+        "total_credits": 20,
+        "total_credit_points": 132
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 40,
+          "final_grade": "D",
+          "credit_points": 12
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 56,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 53,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 51,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 42,
+          "final_grade": "D",
+          "credit_points": 8
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058719",
+        "name": "Dudhwadkar Sujal Prashant Vaishnavi",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 6.7,
+        "total_credits": 20,
+        "total_credit_points": 134
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 38,
+          "final_grade": "D",
+          "credit_points": 12
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 49,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 65,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 68,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 44,
+          "final_grade": "D",
+          "credit_points": 8
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058720",
+        "name": "Farooqui Mohd Maroof Naushad Ahmed S",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.55,
+        "total_credits": 20,
+        "total_credit_points": 171
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 57,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 80,
+          "final_grade": "O",
+          "credit_points": 30
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 59,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 71,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 57,
+          "final_grade": "B+",
+          "credit_points": 14
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058721",
+        "name": "Gajbhiye Kashish Deepak Jyoti",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.1,
+        "total_credits": 20,
+        "total_credit_points": 162
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 63,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 67,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 58,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 55,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 61,
+          "final_grade": "A",
+          "credit_points": 16
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058722",
+        "name": "Gawade Harshal Sanjay Sejal",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "FAIL",
+        "sgpa": null,
+        "total_credits": 20,
+        "total_credit_points": 120
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 56,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 59,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 42,
+          "final_grade": "D",
+          "credit_points": 12
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 41,
+          "final_grade": "D",
+          "credit_points": 8
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058723",
+        "name": "Ghag Vedant Dipak Dipali",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "FAIL",
+        "sgpa": null,
+        "total_credits": 20,
+        "total_credit_points": 113
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 49,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 51,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 69,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058724",
+        "name": "Ghorapade Devayani Nitin Malan",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.5,
+        "total_credits": 20,
+        "total_credit_points": 170
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 58,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 66,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 72,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 80,
+          "final_grade": "O",
+          "credit_points": 30
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 50,
+          "final_grade": "B",
+          "credit_points": 12
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058725",
+        "name": "Ghutukade Ganesh Dada Nanda",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.3,
+        "total_credits": 20,
+        "total_credit_points": 146
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 68,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 59,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 47,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 63,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 68,
+          "final_grade": "A",
+          "credit_points": 16
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058726",
+        "name": "Gosavi Manali Mangesh Kavita",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.3,
+        "total_credits": 20,
+        "total_credit_points": 166
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 67,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 67,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 65,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 60,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 66,
+          "final_grade": "A",
+          "credit_points": 16
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058727",
+        "name": "Gupta Anjali Sunil Poonam",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.95,
+        "total_credits": 20,
+        "total_credit_points": 159
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 51,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 63,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 57,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 66,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 61,
+          "final_grade": "A",
+          "credit_points": 16
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058728",
+        "name": "Gupta Shreya Bhola Sunita",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.25,
+        "total_credits": 20,
+        "total_credit_points": 165
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 63,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 60,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 59,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 62,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 57,
+          "final_grade": "B+",
+          "credit_points": 14
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058729",
+        "name": "Gurav Parnasi Narayan Namrata",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.5,
+        "total_credits": 20,
+        "total_credit_points": 170
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 68,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 68,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 73,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 49,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 79,
+          "final_grade": "O",
+          "credit_points": 20
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058730",
+        "name": "Gurav Ria Ravindra Sonal",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.65,
+        "total_credits": 20,
+        "total_credit_points": 173
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 63,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 54,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 81,
+          "final_grade": "O",
+          "credit_points": 30
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 75,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 75,
+          "final_grade": "A+",
+          "credit_points": 18
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058731",
+        "name": "Holkar Lakhan Siddheshwar Sunita",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.2,
+        "total_credits": 20,
+        "total_credit_points": 144
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 49,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 69,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 66,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 60,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 43,
+          "final_grade": "D",
+          "credit_points": 8
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058732",
+        "name": "Mirkar Haniya Mohammed Hanif Nazima",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.1,
+        "total_credits": 20,
+        "total_credit_points": 162
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 57,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 56,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 67,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 68,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 74,
+          "final_grade": "A+",
+          "credit_points": 18
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058733",
+        "name": "Pandey Abhishek Rajesh Sangita",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.4,
+        "total_credits": 20,
+        "total_credit_points": 148
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 53,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 75,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 54,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 55,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 37,
+          "final_grade": "D",
+          "credit_points": 8
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058734",
+        "name": "Phadatare Darshan Sachin Sujata",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.0,
+        "total_credits": 20,
+        "total_credit_points": 160
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 62,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 54,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 61,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 62,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 56,
+          "final_grade": "B+",
+          "credit_points": 14
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058735",
+        "name": "Sawant Isha Dhruvabal Pooja",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.9,
+        "total_credits": 20,
+        "total_credit_points": 178
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 72,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 68,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 72,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 61,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 66,
+          "final_grade": "A",
+          "credit_points": 16
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058736",
+        "name": "Sonavane Aditya Ganesh Jyoti",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "FAIL",
+        "sgpa": null,
+        "total_credits": 20,
+        "total_credit_points": 52
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 55,
+          "final_grade": "B+",
+          "credit_points": 14
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058779",
+        "name": "Mali Jyoti Dattatray Suman",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "FAIL",
+        "sgpa": null,
+        "total_credits": 20,
+        "total_credit_points": 111
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 54,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 63,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 48,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 65,
+          "final_grade": "A",
+          "credit_points": 16
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058796",
+        "name": "Pimpalkar Omkar Rajendra Rajeshri",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "FAIL",
+        "sgpa": null,
+        "total_credits": 17,
+        "total_credit_points": 105
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 47,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 48,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 48,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 48,
+          "final_grade": "C",
+          "credit_points": 10
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058804",
+        "name": "Bansode Mithilesh Vinod Sandhya",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.1,
+        "total_credits": 20,
+        "total_credit_points": 162
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 50,
+          "final_grade": "A+",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 46,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 60,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 47,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 49,
+          "final_grade": "A",
+          "credit_points": 24
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058805",
+        "name": "Jadhav Maithili Sachin Jadhav Lalita",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.8,
+        "total_credits": 20,
+        "total_credit_points": 156
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 52,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 72,
+          "final_grade": "O",
+          "credit_points": 30
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 85,
+          "final_grade": "O",
+          "credit_points": 30
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 38,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 53,
+          "final_grade": "B",
+          "credit_points": 18
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058806",
+        "name": "Jaiswar Aman Dindayal Hema",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.75,
+        "total_credits": 20,
+        "total_credit_points": 155
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 69,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 53,
+          "final_grade": "A+",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 49,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 41,
+          "final_grade": "B+",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 53,
+          "final_grade": "B",
+          "credit_points": 18
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058807",
+        "name": "Jogdankar Ankita Brahmanand Anamika",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 6.75,
+        "total_credits": 20,
+        "total_credit_points": 135
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 67,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 40,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 30,
+          "final_grade": "D",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 34,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 48,
+          "final_grade": "C",
+          "credit_points": 15
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058808",
+        "name": "Kadam Pratik Vijay Mohini",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 6.8,
+        "total_credits": 20,
+        "total_credit_points": 136
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 56,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 48,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 30,
+          "final_grade": "D",
+          "credit_points": 12
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 42,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 56,
+          "final_grade": "B+",
+          "credit_points": 21
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058809",
+        "name": "Kamble Ayush Anant Anuja",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "FAIL",
+        "sgpa": null,
+        "total_credits": 13,
+        "total_credit_points": 87
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 44,
+          "final_grade": "D",
+          "credit_points": 12
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058810",
+        "name": "Kamble Omkar Prakash Savita",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "FAIL",
+        "sgpa": null,
+        "total_credits": 19,
+        "total_credit_points": 135
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 52,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 53,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 37,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 48,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 69,
+          "final_grade": "A",
+          "credit_points": 24
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058811",
+        "name": "Kandali Siddharth Soma Seema",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.65,
+        "total_credits": 20,
+        "total_credit_points": 173
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 67,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 48,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 59,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 75,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 69,
+          "final_grade": "A",
+          "credit_points": 24
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058812",
+        "name": "Kandali Siddhesh Soma Alka",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "FAIL",
+        "sgpa": null,
+        "total_credits": 19,
+        "total_credit_points": 149
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 68,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 63,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 53,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 36,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 49,
+          "final_grade": "C",
+          "credit_points": 15
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058813",
+        "name": "Kangane Snehal Dilip Vaishali",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.25,
+        "total_credits": 20,
+        "total_credit_points": 165
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 61,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 62,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 48,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 34,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 49,
+          "final_grade": "C",
+          "credit_points": 15
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058814",
+        "name": "Kasbe Sakshi Shashikant Kanchan",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.5,
+        "total_credits": 20,
+        "total_credit_points": 170
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 71,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 66,
+          "final_grade": "O",
+          "credit_points": 30
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 50,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 32,
+          "final_grade": "D",
+          "credit_points": 14
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 49,
+          "final_grade": "C",
+          "credit_points": 15
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058815",
+        "name": "Kashyap Aryan Ravindra Sharda",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 9.45,
+        "total_credits": 20,
+        "total_credit_points": 189
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 80,
+          "final_grade": "O",
+          "credit_points": 30
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 70,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 64,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 83,
+          "final_grade": "O",
+          "credit_points": 30
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 79,
+          "final_grade": "O",
+          "credit_points": 20
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058825",
+        "name": "Mankar Rohit Laxman Sonali",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 9.05,
+        "total_credits": 20,
+        "total_credit_points": 181
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 72,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 47,
+          "final_grade": "A",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 65,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 60,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 81,
+          "final_grade": "O",
+          "credit_points": 30
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058935",
+        "name": "Shetty Dhanush Ramakrishna Ratnavath",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 6.7,
+        "total_credits": 20,
+        "total_credit_points": 134
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 47,
+          "final_grade": "A",
+          "credit_points": 19
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 66,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 48,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 33,
+          "final_grade": "D",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 50,
+          "final_grade": "B",
+          "credit_points": 16
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058927",
+        "name": "Sarkar Taj Palash Bapi",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 9.1,
+        "total_credits": 20,
+        "total_credit_points": 182
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 79,
+          "final_grade": "O",
+          "credit_points": 30
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 73,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 77,
+          "final_grade": "O",
+          "credit_points": 30
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 66,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 64,
+          "final_grade": "A",
+          "credit_points": 16
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058816",
+        "name": "Kate Devashree Sachin Prerana",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.9,
+        "total_credits": 20,
+        "total_credit_points": 158
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 66,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 62,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 54,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 68,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 70,
+          "final_grade": "A+",
+          "credit_points": 18
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058817",
+        "name": "Kelkar Soham Shailesh Kamini",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.35,
+        "total_credits": 20,
+        "total_credit_points": 147
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 55,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 59,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 38,
+          "final_grade": "B",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 53,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 53,
+          "final_grade": "B",
+          "credit_points": 18
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058818",
+        "name": "Khan Mohd Ashfakh Mohd Kayum Nafisa",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.05,
+        "total_credits": 20,
+        "total_credit_points": 161
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 74,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 65,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 58,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 32,
+          "final_grade": "D",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 47,
+          "final_grade": "C",
+          "credit_points": 15
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058819",
+        "name": "Khan Mohd Laraib Mohd Azhar Shakilabano",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.85,
+        "total_credits": 20,
+        "total_credit_points": 157
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 65,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 57,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 31,
+          "final_grade": "D",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 52,
+          "final_grade": "A",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 67,
+          "final_grade": "A",
+          "credit_points": 24
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058820",
+        "name": "Khan Rahat Azizur Rehman Shaista Parveen",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.5,
+        "total_credits": 20,
+        "total_credit_points": 150
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 64,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 47,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 37,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 30,
+          "final_grade": "D",
+          "credit_points": 12
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 41,
+          "final_grade": "D",
+          "credit_points": 12
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058821",
+        "name": "Kharatmol Gayatri Lakamaji Hemavati",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 6.4,
+        "total_credits": 20,
+        "total_credit_points": 128
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 56,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 71,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 35,
+          "final_grade": "C",
+          "credit_points": 14
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 25,
+          "final_grade": "D",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 40,
+          "final_grade": "C",
+          "credit_points": 15
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058822",
+        "name": "Kite Abhishek Ananda Pushpa",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.3,
+        "total_credits": 20,
+        "total_credit_points": 146
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 50,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 52,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 36,
+          "final_grade": "C",
+          "credit_points": 14
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 50,
+          "final_grade": "A",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 63,
+          "final_grade": "A",
+          "credit_points": 24
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058823",
+        "name": "Lakamble Madhura Sandeep Aruna",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.65,
+        "total_credits": 20,
+        "total_credit_points": 173
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 74,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 58,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 71,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 47,
+          "final_grade": "A",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 62,
+          "final_grade": "A",
+          "credit_points": 24
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058824",
+        "name": "Lingayat Varad Ghanshyam Anuradha",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.1,
+        "total_credits": 20,
+        "total_credit_points": 142
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 63,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 56,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 37,
+          "final_grade": "C",
+          "credit_points": 14
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 33,
+          "final_grade": "D",
+          "credit_points": 13
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 46,
+          "final_grade": "C",
+          "credit_points": 15
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058826",
+        "name": "Maroliwala Jahanvee Jayesh Priti",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.35,
+        "total_credits": 20,
+        "total_credit_points": 167
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 66,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 71,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 48,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 36,
+          "final_grade": "C",
+          "credit_points": 14
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 50,
+          "final_grade": "B",
+          "credit_points": 18
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058839",
+        "name": "Parab Ridvik Ajit Akanksha",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.5,
+        "total_credits": 20,
+        "total_credit_points": 150
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 71,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 61,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 58,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 42,
+          "final_grade": "D",
+          "credit_points": 12
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 71,
+          "final_grade": "A+",
+          "credit_points": 18
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058827",
+        "name": "Maurya Isha Omprakash Sunita",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.45,
+        "total_credits": 20,
+        "total_credit_points": 169
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 75,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 67,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 49,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 34,
+          "final_grade": "C",
+          "credit_points": 14
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 48,
+          "final_grade": "C",
+          "credit_points": 15
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058828",
+        "name": "Maurya Saurabh Anil Shishkumari",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.35,
+        "total_credits": 20,
+        "total_credit_points": 147
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 51,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 58,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 38,
+          "final_grade": "B",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 52,
+          "final_grade": "A",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 63,
+          "final_grade": "A",
+          "credit_points": 24
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058829",
+        "name": "Mhapralkar Sanika Manohar Mayuri",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "FAIL",
+        "sgpa": null,
+        "total_credits": 6,
+        "total_credit_points": 50
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058830",
+        "name": "Modak Dewang Chandrashekhar Shweta",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.35,
+        "total_credits": 20,
+        "total_credit_points": 147
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 56,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 67,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 39,
+          "final_grade": "B",
+          "credit_points": 14
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 54,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 66,
+          "final_grade": "A",
+          "credit_points": 24
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058831",
+        "name": "Molke Soham Dattatray Deepmala",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.6,
+        "total_credits": 20,
+        "total_credit_points": 172
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 61,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 62,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 52,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 67,
+          "final_grade": "O",
+          "credit_points": 30
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 82,
+          "final_grade": "O",
+          "credit_points": 30
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058832",
+        "name": "More Pratik Shyamsundar Tanuja",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 6.75,
+        "total_credits": 20,
+        "total_credit_points": 135
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 65,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 49,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 46,
+          "final_grade": "C",
+          "credit_points": 12
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 30,
+          "final_grade": "D",
+          "credit_points": 11
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 41,
+          "final_grade": "D",
+          "credit_points": 12
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058833",
+        "name": "Nadar Lakchita Kalaiselvan Saraswathi",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.85,
+        "total_credits": 20,
+        "total_credit_points": 157
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 67,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 55,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 52,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 38,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 52,
+          "final_grade": "B",
+          "credit_points": 18
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058834",
+        "name": "Naik Aniket Vijay Shubhangi",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.4,
+        "total_credits": 20,
+        "total_credit_points": 148
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 44,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 57,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 44,
+          "final_grade": "B+",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 30,
+          "final_grade": "D",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 45,
+          "final_grade": "C",
+          "credit_points": 15
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058835",
+        "name": "Nar Vaishnavi Vijay Renuka",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "FAIL",
+        "sgpa": null,
+        "total_credits": 6,
+        "total_credit_points": 37
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058836",
+        "name": "Narvekar Sarvesh Surendra Sejal",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.0,
+        "total_credits": 20,
+        "total_credit_points": 160
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 54,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 71,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 41,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 47,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 61,
+          "final_grade": "A",
+          "credit_points": 24
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058837",
+        "name": "Nikam Neha Arjun Vaishali",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.35,
+        "total_credits": 20,
+        "total_credit_points": 167
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 61,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 63,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 45,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 39,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 56,
+          "final_grade": "B+",
+          "credit_points": 21
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058838",
+        "name": "Parab Diya Bhanudas Megha",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.0,
+        "total_credits": 20,
+        "total_credit_points": 160
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 73,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 54,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 38,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 55,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 68,
+          "final_grade": "A",
+          "credit_points": 24
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058840",
+        "name": "Patil Bhakti Kishor Madhuri",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.05,
+        "total_credits": 20,
+        "total_credit_points": 161
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 72,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 69,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 52,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 52,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 82,
+          "final_grade": "O",
+          "credit_points": 20
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058841",
+        "name": "Patil Riya Laxmikant Risha",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 6.45,
+        "total_credits": 20,
+        "total_credit_points": 129
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 54,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 46,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 54,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 43,
+          "final_grade": "D",
+          "credit_points": 12
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 51,
+          "final_grade": "B",
+          "credit_points": 12
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058842",
+        "name": "Patil Rohan Dnyaneshwar Sarla",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 6.9,
+        "total_credits": 20,
+        "total_credit_points": 138
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 58,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 39,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 30,
+          "final_grade": "D",
+          "credit_points": 10
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 40,
+          "final_grade": "D",
+          "credit_points": 12
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 52,
+          "final_grade": "B",
+          "credit_points": 18
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058843",
+        "name": "Pawar Omkar Vinayak Vinita",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.3,
+        "total_credits": 20,
+        "total_credit_points": 146
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 62,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 56,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 38,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 43,
+          "final_grade": "B+",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 53,
+          "final_grade": "B",
+          "credit_points": 18
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058844",
+        "name": "Pawar Taniksha Sanjay Shruti",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.65,
+        "total_credits": 20,
+        "total_credit_points": 173
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 77,
+          "final_grade": "O",
+          "credit_points": 30
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 80,
+          "final_grade": "O",
+          "credit_points": 30
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 37,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 56,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 54,
+          "final_grade": "B",
+          "credit_points": 18
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058845",
+        "name": "Pokle Mahek Dattaram Sarika",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.75,
+        "total_credits": 20,
+        "total_credit_points": 155
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 76,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 47,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 64,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 48,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 78,
+          "final_grade": "O",
+          "credit_points": 20
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058846",
+        "name": "Purohit Meet Prakash Jaya",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.2,
+        "total_credits": 20,
+        "total_credit_points": 164
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 67,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 63,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 60,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 53,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 80,
+          "final_grade": "O",
+          "credit_points": 20
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058847",
+        "name": "Rahate Medha Rohit Rachana",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 6.35,
+        "total_credits": 20,
+        "total_credit_points": 127
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 48,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 49,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 46,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 47,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 70,
+          "final_grade": "A+",
+          "credit_points": 18
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058848",
+        "name": "Taloskar Maitri Sanjay Jayshree",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "FAIL",
+        "sgpa": null,
+        "total_credits": 17,
+        "total_credit_points": 131
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 52,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 58,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 54,
+          "final_grade": "B",
+          "credit_points": 18
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058914",
+        "name": "Bhoir Yash Parshuram Kalpana",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.5,
+        "total_credits": 20,
+        "total_credit_points": 170
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 62,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 65,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 62,
+          "final_grade": "O",
+          "credit_points": 30
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 47,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 61,
+          "final_grade": "A",
+          "credit_points": 24
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058915",
+        "name": "Dake Sharwari Chandrakant Sejal",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.85,
+        "total_credits": 20,
+        "total_credit_points": 157
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 64,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 58,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 45,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 37,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 50,
+          "final_grade": "B",
+          "credit_points": 18
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058916",
+        "name": "Gaikwad Sohan Santosh Namrata",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.6,
+        "total_credits": 20,
+        "total_credit_points": 152
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 72,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 53,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 56,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 31,
+          "final_grade": "D",
+          "credit_points": 12
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 46,
+          "final_grade": "C",
+          "credit_points": 15
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058917",
+        "name": "Gurav Sameera Laxman Veena",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.1,
+        "total_credits": 20,
+        "total_credit_points": 142
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 59,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 56,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 42,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 36,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 50,
+          "final_grade": "B",
+          "credit_points": 18
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058918",
+        "name": "Jambhale Sanjana Dinkar Manisha",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "FAIL",
+        "sgpa": null,
+        "total_credits": 12,
+        "total_credit_points": 97
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 48,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058919",
+        "name": "Rane Ruchi Vipin Vishakha",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.75,
+        "total_credits": 20,
+        "total_credit_points": 175
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 69,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 63,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 48,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 47,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 63,
+          "final_grade": "A",
+          "credit_points": 24
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058920",
+        "name": "Raul Vedang Vishal Dipti",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 6.55,
+        "total_credits": 20,
+        "total_credit_points": 131
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 69,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 49,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 24,
+          "final_grade": "D",
+          "credit_points": 12
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 33,
+          "final_grade": "D",
+          "credit_points": 12
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 48,
+          "final_grade": "C",
+          "credit_points": 15
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058921",
+        "name": "Raut Yogesh Janardan Jagrutee",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 6.4,
+        "total_credits": 20,
+        "total_credit_points": 128
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 63,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 49,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 43,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 32,
+          "final_grade": "D",
+          "credit_points": 12
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 43,
+          "final_grade": "D",
+          "credit_points": 12
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058922",
+        "name": "Rongate Om Budhaji Nirmala",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 6.8,
+        "total_credits": 20,
+        "total_credit_points": 136
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 50,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 43,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 44,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 35,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 45,
+          "final_grade": "C",
+          "credit_points": 15
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058923",
+        "name": "Salunkhe Niraj Mahendra Sanjana",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.9,
+        "total_credits": 20,
+        "total_credit_points": 158
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 43,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 45,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 57,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 66,
+          "final_grade": "O",
+          "credit_points": 30
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 79,
+          "final_grade": "A+",
+          "credit_points": 27
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058924",
+        "name": "Salvi Siddhi Nitin Dhanashri",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.1,
+        "total_credits": 20,
+        "total_credit_points": 162
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 55,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 62,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 51,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 35,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 52,
+          "final_grade": "B",
+          "credit_points": 18
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058925",
+        "name": "Samalla Bharadvaj Ramprasad Laharika",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.05,
+        "total_credits": 20,
+        "total_credit_points": 141
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 51,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 44,
+          "final_grade": "D",
+          "credit_points": 12
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 36,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 47,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 64,
+          "final_grade": "A",
+          "credit_points": 24
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058926",
+        "name": "Saravade Shvet Dayavansh Pratiksha",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.1,
+        "total_credits": 20,
+        "total_credit_points": 162
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 64,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 62,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 53,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 52,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 66,
+          "final_grade": "A",
+          "credit_points": 24
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058928",
+        "name": "Satam Chintan Anil Anjali",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.55,
+        "total_credits": 20,
+        "total_credit_points": 171
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 60,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 72,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 49,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 66,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 65,
+          "final_grade": "A",
+          "credit_points": 24
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058929",
+        "name": "Satpute Prajot Mangesh Rajni",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.05,
+        "total_credits": 20,
+        "total_credit_points": 141
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 51,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 37,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 44,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 45,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 58,
+          "final_grade": "B+",
+          "credit_points": 21
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058930",
+        "name": "Satpute Yadnya Santosh Satpute Rajashree Satpute",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.65,
+        "total_credits": 20,
+        "total_credit_points": 173
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 65,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 60,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 65,
+          "final_grade": "O",
+          "credit_points": 30
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 58,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 73,
+          "final_grade": "A+",
+          "credit_points": 27
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058931",
+        "name": "Shaikh Khekashan Parveen Mohammed Aslam Jannatulf",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.95,
+        "total_credits": 20,
+        "total_credit_points": 179
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 83,
+          "final_grade": "O",
+          "credit_points": 30
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 72,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 56,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 45,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 59,
+          "final_grade": "B+",
+          "credit_points": 21
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058932",
+        "name": "Shaikh Mohammed Maaz Sharifuddin Asiya",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 6.75,
+        "total_credits": 20,
+        "total_credit_points": 135
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 50,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 34,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 35,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 46,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 59,
+          "final_grade": "B+",
+          "credit_points": 21
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058933",
+        "name": "Shaikh Nisha Hasmukh Mary",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.2,
+        "total_credits": 20,
+        "total_credit_points": 164
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 58,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 65,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 45,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 60,
+          "final_grade": "O",
+          "credit_points": 30
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 74,
+          "final_grade": "A+",
+          "credit_points": 27
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058936",
+        "name": "Shinde Bhumika Deepak Sangeeta",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.6,
+        "total_credits": 20,
+        "total_credit_points": 152
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 59,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 63,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 45,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 40,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 53,
+          "final_grade": "B",
+          "credit_points": 18
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058937",
+        "name": "Shingade Aditya Prakash Anjali",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "FAIL",
+        "sgpa": null,
+        "total_credits": 8,
+        "total_credit_points": 69
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058938",
+        "name": "Singh Durga Shailendra Manju",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.4,
+        "total_credits": 20,
+        "total_credit_points": 168
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 59,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 64,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 50,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 57,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 74,
+          "final_grade": "A+",
+          "credit_points": 27
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058940",
+        "name": "Tambe Siddhesh Sandesh Sadhana",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.5,
+        "total_credits": 20,
+        "total_credit_points": 170
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 64,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 64,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 49,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 66,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 64,
+          "final_grade": "A",
+          "credit_points": 24
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058941",
+        "name": "Tamhanekar Devang Kishor Ruchi",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.0,
+        "total_credits": 20,
+        "total_credit_points": 160
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 65,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 69,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 38,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 33,
+          "final_grade": "D",
+          "credit_points": 12
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 52,
+          "final_grade": "B",
+          "credit_points": 18
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058942",
+        "name": "Taral Aditi Prasad Prajakta",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.7,
+        "total_credits": 20,
+        "total_credit_points": 154
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 61,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 54,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 37,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 30,
+          "final_grade": "D",
+          "credit_points": 12
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 46,
+          "final_grade": "C",
+          "credit_points": 15
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058943",
+        "name": "Tiwari Sejal Ganesh Archana",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.6,
+        "total_credits": 20,
+        "total_credit_points": 172
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 69,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 58,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 42,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 58,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 73,
+          "final_grade": "A+",
+          "credit_points": 27
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058944",
+        "name": "Tukrul Vedashree Rajesh Kalpana",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.25,
+        "total_credits": 20,
+        "total_credit_points": 165
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 78,
+          "final_grade": "O",
+          "credit_points": 30
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 66,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 36,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 38,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 56,
+          "final_grade": "B+",
+          "credit_points": 21
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058945",
+        "name": "Utnoori Vijay Santosh Rajita",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "FAIL",
+        "sgpa": null,
+        "total_credits": 19,
+        "total_credit_points": 161
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 69,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 65,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 71,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": null,
+          "final_grade": "F",
+          "credit_points": 0
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058946",
+        "name": "Varma Kartik Ramesh Anita",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.0,
+        "total_credits": 20,
+        "total_credit_points": 160
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 69,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 44,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 35,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 54,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 76,
+          "final_grade": "A+",
+          "credit_points": 27
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058947",
+        "name": "Vidhate Kartik Shivaji Hemangi",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 9.3,
+        "total_credits": 20,
+        "total_credit_points": 186
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 81,
+          "final_grade": "O",
+          "credit_points": 30
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 74,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 68,
+          "final_grade": "O",
+          "credit_points": 30
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 82,
+          "final_grade": "O",
+          "credit_points": 30
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 72,
+          "final_grade": "A+",
+          "credit_points": 27
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058948",
+        "name": "Wadkar Shravani Ganesh Rittika",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.65,
+        "total_credits": 20,
+        "total_credit_points": 173
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 68,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 62,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 58,
+          "final_grade": "A+",
+          "credit_points": 27
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 41,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 58,
+          "final_grade": "B+",
+          "credit_points": 21
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058949",
+        "name": "Yadav Saloni Lilladhar Kamlavati",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 7.85,
+        "total_credits": 20,
+        "total_credit_points": 157
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 65,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 62,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 38,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 60,
+          "final_grade": "O",
+          "credit_points": 30
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 74,
+          "final_grade": "A+",
+          "credit_points": 27
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058939",
+        "name": "Singh Neeraj Balwant Manju",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "PASS",
+        "sgpa": 8.2,
+        "total_credits": 20,
+        "total_credit_points": 164
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 67,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 63,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 56,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 57,
+          "final_grade": "B+",
+          "credit_points": 21
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 78,
+          "final_grade": "O",
+          "credit_points": 20
+        }
+      ]
+    },
+    {
+      "student": {
+        "seat_no": "7058940",
+        "name": "Shedge Sanika Santosh Asha",
+        "college": "Ruparel College",
+        "programme": "B.Sc. Computer Science",
+        "semester": 5,
+        "exam_session": "November 2025",
+        "result_status": "FAIL",
+        "sgpa": null,
+        "total_credits": 20,
+        "total_credit_points": 113
+      },
+      "subjects": [
+        {
+          "course_code": "USCS501",
+          "subject_name": "Artificial Intelligence",
+          "credits": 3,
+          "total_marks": 52,
+          "final_grade": "B",
+          "credit_points": 18
+        },
+        {
+          "course_code": "USCS502",
+          "subject_name": "Information & Network Security",
+          "credits": 3,
+          "total_marks": 61,
+          "final_grade": "A",
+          "credit_points": 24
+        },
+        {
+          "course_code": "USCS5032",
+          "subject_name": "Software Testing & Quality Assurance",
+          "credits": 3,
+          "total_marks": 47,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5041",
+          "subject_name": "Cyber Forensics",
+          "credits": 3,
+          "total_marks": 47,
+          "final_grade": "C",
+          "credit_points": 15
+        },
+        {
+          "course_code": "USCS5052",
+          "subject_name": "Operations Research",
+          "credits": 2,
+          "total_marks": 40,
+          "final_grade": "D",
+          "credit_points": 8
+        }
+      ]
+    }
+  ]
+}

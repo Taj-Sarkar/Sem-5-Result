@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en" class="antialiased">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Academic Results</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            fontFamily: { sans: ["Inter", "sans-serif"] },
+          },
+        },
+      };
+    </script>
+
+    <!-- Font: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Vue.js -->
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
+    <style>
+      body {
+        background-color: #fafafa;
+        color: #18181b;
+        transition: background-color 0.3s ease, color 0.3s ease;
+      }
+
+      html.dark body {
+        background-color: #09090b;
+        color: #f4f4f5;
+      }
+
+      /* Animations */
+      .list-enter-active,
+      .list-leave-active {
+        transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+      .list-enter-from,
+      .list-leave-to {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      .list-leave-active {
+        position: absolute;
+      }
+      .list-move {
+        transition: transform 0.4s ease;
+      }
+
+      .modal-enter-active,
+      .modal-leave-active {
+        transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+      .modal-enter-from,
+      .modal-leave-to {
+        opacity: 0;
+        transform: scale(0.98);
+      }
+
+      .fade-enter-active,
+      .fade-leave-active {
+        transition: opacity 0.2s ease;
+      }
+      .fade-enter-from,
+      .fade-leave-to {
+        opacity: 0;
+      }
+
+      .dropdown-enter-active,
+      .dropdown-leave-active {
+        transition: all 0.2s ease-out;
+      }
+      .dropdown-enter-from,
+      .dropdown-leave-to {
+        opacity: 0;
+        transform: translateY(-10px);
+      }
+
+      .blur-header {
+        background: rgba(250, 250, 250, 0.85);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+      }
+      html.dark .blur-header {
+        background: rgba(9, 9, 11, 0.85);
+        border-bottom-color: #27272a;
+      }
+
+      .minimal-scroll::-webkit-scrollbar {
+        width: 4px;
+      }
+      .minimal-scroll::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      .minimal-scroll::-webkit-scrollbar-thumb {
+        background: #e4e4e7;
+        border-radius: 10px;
+      }
+      html.dark .minimal-scroll::-webkit-scrollbar-thumb {
+        background: #3f3f46;
+      }
+    </style>
+  </head>
+  <body
+    class="selection:bg-zinc-900 selection:text-white dark:selection:bg-zinc-100 dark:selection:text-zinc-900"
+  >
+    <div id="app" class="min-h-screen flex flex-col">
+      <!-- Header -->
+      <header
+        class="fixed top-0 w-full z-40 blur-header border-b border-zinc-100 dark:border-zinc-800 transition-all duration-300"
+      >
+        <div
+          class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between"
+        >
+          <div class="flex items-center gap-3">
+            <div
+              class="w-8 h-8 bg-zinc-900 dark:bg-white rounded-full flex items-center justify-center text-white dark:text-zinc-900"
+            >
+              <svg
+                class="w-4 h-4"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M13 10V3L4 14h7v7l9-11h-7z"
+                />
+              </svg>
+            </div>
+            <span
+              class="font-medium tracking-tight text-lg text-zinc-900 dark:text-white"
+              >Results<span class="text-zinc-400 dark:text-zinc-500"
+                >2025</span
+              ></span
+            >
+          </div>
+
+          <div class="flex items-center gap-6">
+            <div
+              class="text-xs font-medium text-zinc-400 uppercase tracking-widest hidden sm:block"
+            >
+              November Session
+            </div>
+            <!-- Dark Mode Toggle -->
+            <button
+              @click="toggleTheme"
+              class="w-8 h-8 rounded-full flex items-center justify-center bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300 transition-colors hover:bg-zinc-200 dark:hover:bg-zinc-700"
+            >
+              <svg
+                v-if="isDark"
+                class="w-4 h-4"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"
+                />
+              </svg>
+              <svg
+                v-else
+                class="w-4 h-4"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-grow pt-32 pb-20 px-6 w-full max-w-6xl mx-auto">
+        <!-- Controls -->
+        <div class="mb-10 max-w-2xl mx-auto text-center space-y-8">
+          <h1
+            class="text-4xl sm:text-5xl font-light text-zinc-900 dark:text-white tracking-tight transition-colors"
+          >
+            Student Performance.
+          </h1>
+
+          <!-- Search Bar -->
+          <div class="relative z-20">
+            <div
+              class="bg-white dark:bg-zinc-900 rounded-full shadow-[0_8px_30px_rgb(0,0,0,0.04)] dark:shadow-[0_8px_30px_rgb(0,0,0,0.2)] p-1.5 flex items-center border border-zinc-200 dark:border-zinc-800 transition-all duration-300 focus-within:ring-2 focus-within:ring-zinc-200 dark:focus-within:ring-zinc-700 focus-within:border-transparent"
+            >
+              <div class="pl-4 text-zinc-400">
+                <svg
+                  class="w-5 h-5"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+                  />
+                </svg>
+              </div>
+
+              <!-- Input with Debounce Logic -->
+              <input
+                v-model="rawSearch"
+                @input="handleInput"
+                type="text"
+                class="w-full bg-transparent border-none outline-none focus:ring-0 text-zinc-700 dark:text-zinc-200 placeholder-zinc-400 h-10 px-3"
+                placeholder="Search by name or seat number..."
+              />
+
+              <div class="h-6 w-px bg-zinc-200 dark:bg-zinc-700 mx-2"></div>
+
+              <!-- Custom Dropdown Trigger -->
+              <div class="relative" ref="dropdownRef">
+                <button
+                  @click="showDropdown = !showDropdown"
+                  class="h-10 px-4 rounded-full flex items-center gap-2 text-sm font-medium text-zinc-600 dark:text-zinc-300 hover:bg-zinc-50 dark:hover:bg-zinc-800 transition-colors whitespace-nowrap"
+                >
+                  <span class="capitalize"
+                    >{{ filterStatus === 'all' ? 'All Status' : filterStatus
+                    }}</span
+                  >
+                  <svg
+                    class="w-4 h-4 text-zinc-400 transition-transform duration-200"
+                    :class="{ 'rotate-180': showDropdown }"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M19 9l-7 7-7-7"
+                    />
+                  </svg>
+                </button>
+                <transition name="dropdown">
+                  <div
+                    v-if="showDropdown"
+                    class="absolute right-0 top-full mt-2 w-40 bg-white dark:bg-zinc-900 border border-zinc-100 dark:border-zinc-700 rounded-2xl shadow-xl overflow-hidden py-1 z-30 origin-top-right"
+                  >
+                    <button
+                      v-for="opt in ['all', 'PASS', 'FAIL']"
+                      :key="opt"
+                      @click="selectFilter(opt)"
+                      class="w-full text-left px-4 py-2.5 text-sm transition-colors flex items-center justify-between group"
+                      :class="filterStatus === opt ? 'bg-zinc-50 dark:bg-zinc-800 text-zinc-900 dark:text-white font-medium' : 'text-zinc-500 dark:text-zinc-400 hover:bg-zinc-50 dark:hover:bg-zinc-800'"
+                    >
+                      <span class="capitalize"
+                        >{{ opt === 'all' ? 'All' : opt }}</span
+                      >
+                      <svg
+                        v-if="filterStatus === opt"
+                        class="w-4 h-4 text-zinc-900 dark:text-white"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M5 13l4 4L19 7"
+                        />
+                      </svg>
+                    </button>
+                  </div>
+                </transition>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stats Bar -->
+        <div
+          class="flex justify-between items-center text-xs text-zinc-400 mb-6 px-2"
+        >
+          <span
+            >Showing {{ displayedList.length }} of {{ filteredList.length }}
+            results</span
+          >
+          <span v-if="loading" class="animate-pulse">Updating...</span>
+        </div>
+
+        <!-- Loader -->
+        <div
+          v-if="loading"
+          class="flex flex-col items-center justify-center py-20"
+        >
+          <div
+            class="w-1.5 h-1.5 bg-zinc-900 dark:bg-white rounded-full animate-ping"
+          ></div>
+          <p class="mt-4 text-sm text-zinc-400 font-light">Loading data...</p>
+        </div>
+
+        <!-- Error -->
+        <div v-else-if="error" class="text-center py-20">
+          <p class="text-zinc-500">{{ error }}</p>
+        </div>
+
+        <!-- Results Grid (Paginated) -->
+        <transition-group
+          tag="div"
+          name="list"
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 relative"
+          v-else
+        >
+          <div
+            v-for="item in displayedList"
+            :key="item.student.seat_no"
+            @click="openModal(item)"
+            class="group bg-white dark:bg-zinc-900/50 rounded-2xl p-8 cursor-pointer border border-zinc-100 dark:border-zinc-800 hover:border-zinc-200 dark:hover:border-zinc-600 shadow-sm hover:shadow-xl dark:hover:shadow-black/20 transition-all duration-300 ease-out transform hover:-translate-y-1 relative overflow-hidden"
+          >
+            <div
+              class="absolute top-8 right-8 w-2 h-2 rounded-full transition-colors duration-300"
+              :class="item.student.result_status === 'PASS' ? 'bg-emerald-400 shadow-[0_0_10px_rgba(52,211,153,0.4)]' : 'bg-rose-400 shadow-[0_0_10px_rgba(251,113,133,0.4)]'"
+            ></div>
+            <div class="mb-8">
+              <p class="text-xs font-medium text-zinc-400 mb-2 font-mono">
+                #{{ item.student.seat_no }}
+              </p>
+              <h3
+                class="text-xl font-medium text-zinc-900 dark:text-zinc-100 group-hover:text-zinc-600 dark:group-hover:text-zinc-300 transition-colors leading-snug"
+              >
+                {{ item.student.name }}
+              </h3>
+            </div>
+            <div
+              class="flex items-end justify-between pt-6 border-t border-dashed border-zinc-100 dark:border-zinc-800"
+            >
+              <div>
+                <p
+                  class="text-[10px] uppercase tracking-widest text-zinc-400 mb-1"
+                >
+                  SGPA
+                </p>
+                <p class="text-3xl font-light text-zinc-900 dark:text-white">
+                  {{ item.student.sgpa }}
+                </p>
+              </div>
+              <div class="text-right">
+                <p
+                  class="text-[10px] uppercase tracking-widest text-zinc-400 mb-1"
+                >
+                  Credits
+                </p>
+                <p class="text-lg font-normal text-zinc-600 dark:text-zinc-400">
+                  {{ item.student.total_credits }}
+                </p>
+              </div>
+            </div>
+          </div>
+        </transition-group>
+
+        <!-- Load More Trigger -->
+        <div
+          v-if="displayedList.length < filteredList.length"
+          class="mt-12 text-center"
+        >
+          <button
+            @click="loadMore"
+            class="px-6 py-3 rounded-full bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-sm font-medium text-zinc-600 dark:text-zinc-300 shadow-sm hover:shadow-md transition-all"
+          >
+            Load More Results
+          </button>
+        </div>
+
+        <!-- Empty State -->
+        <div
+          v-if="filteredList.length === 0 && !loading"
+          class="text-center py-20 text-zinc-400 font-light"
+        >
+          No results found.
+        </div>
+      </main>
+
+      <!-- Modal -->
+      <transition name="fade">
+        <div
+          v-if="selectedItem"
+          class="fixed inset-0 bg-white/60 dark:bg-black/80 backdrop-blur-md z-50 flex items-center justify-center p-4"
+          @click="selectedItem = null"
+        >
+          <transition name="modal" appear>
+            <div
+              class="bg-white dark:bg-zinc-900 w-full max-w-3xl rounded-[2rem] shadow-2xl dark:shadow-black border border-zinc-100 dark:border-zinc-800 overflow-hidden flex flex-col max-h-[85vh] transition-colors"
+              @click.stop
+            >
+              <div class="px-8 pt-8 pb-4 flex justify-between items-start">
+                <div>
+                  <h2
+                    class="text-2xl font-medium text-zinc-900 dark:text-white"
+                  >
+                    {{ selectedItem.student.name }}
+                  </h2>
+                  <p class="text-zinc-400 text-sm mt-1 font-light">
+                    {{ selectedItem.student.college }}
+                  </p>
+                </div>
+                <button
+                  @click="selectedItem = null"
+                  class="w-8 h-8 rounded-full bg-zinc-50 dark:bg-zinc-800 hover:bg-zinc-100 dark:hover:bg-zinc-700 flex items-center justify-center text-zinc-400 hover:text-zinc-900 dark:hover:text-white transition-colors"
+                >
+                  <svg
+                    class="w-5 h-5"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="1.5"
+                      d="M6 18L18 6M6 6l12 12"
+                    />
+                  </svg>
+                </button>
+              </div>
+              <div
+                class="px-8 py-6 flex gap-12 overflow-x-auto border-b border-zinc-50 dark:border-zinc-800"
+              >
+                <div class="flex-shrink-0">
+                  <span
+                    class="block text-xs text-zinc-400 uppercase tracking-widest mb-1"
+                    >Seat No</span
+                  >
+                  <span
+                    class="text-lg text-zinc-800 dark:text-zinc-200 font-medium"
+                    >{{ selectedItem.student.seat_no }}</span
+                  >
+                </div>
+                <div class="flex-shrink-0">
+                  <span
+                    class="block text-xs text-zinc-400 uppercase tracking-widest mb-1"
+                    >Result</span
+                  >
+                  <span
+                    :class="selectedItem.student.result_status === 'PASS' ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400'"
+                    class="text-lg font-medium"
+                    >{{ selectedItem.student.result_status }}</span
+                  >
+                </div>
+                <div class="flex-shrink-0">
+                  <span
+                    class="block text-xs text-zinc-400 uppercase tracking-widest mb-1"
+                    >SGPA</span
+                  >
+                  <span
+                    class="text-lg text-zinc-800 dark:text-zinc-200 font-medium"
+                    >{{ selectedItem.student.sgpa }}</span
+                  >
+                </div>
+                <div class="flex-shrink-0">
+                  <span
+                    class="block text-xs text-zinc-400 uppercase tracking-widest mb-1"
+                    >Points</span
+                  >
+                  <span
+                    class="text-lg text-zinc-800 dark:text-zinc-200 font-medium"
+                    >{{ selectedItem.student.total_credit_points }}</span
+                  >
+                </div>
+              </div>
+              <div class="overflow-y-auto px-8 py-4 minimal-scroll flex-grow">
+                <table class="w-full text-left border-collapse">
+                  <thead>
+                    <tr>
+                      <th
+                        class="py-4 text-xs font-medium text-zinc-400 uppercase tracking-wider border-b border-zinc-50 dark:border-zinc-800"
+                      >
+                        Subject
+                      </th>
+                      <th
+                        class="py-4 text-xs font-medium text-zinc-400 uppercase tracking-wider border-b border-zinc-50 dark:border-zinc-800 text-right"
+                      >
+                        Marks
+                      </th>
+                      <th
+                        class="py-4 text-xs font-medium text-zinc-400 uppercase tracking-wider border-b border-zinc-50 dark:border-zinc-800 text-center"
+                      >
+                        G
+                      </th>
+                      <th
+                        class="py-4 text-xs font-medium text-zinc-400 uppercase tracking-wider border-b border-zinc-50 dark:border-zinc-800 text-right"
+                      >
+                        CP
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr
+                      v-for="sub in selectedItem.subjects"
+                      :key="sub.course_code"
+                      class="group hover:bg-zinc-50/50 dark:hover:bg-zinc-800/50 transition-colors"
+                    >
+                      <td
+                        class="py-4 border-b border-zinc-50 dark:border-zinc-800 group-last:border-0"
+                      >
+                        <div
+                          class="text-sm font-medium text-zinc-800 dark:text-zinc-200"
+                        >
+                          {{ sub.subject_name }}
+                        </div>
+                        <div class="text-[10px] text-zinc-400 font-mono mt-0.5">
+                          {{ sub.course_code }}
+                        </div>
+                      </td>
+                      <td
+                        class="py-4 border-b border-zinc-50 dark:border-zinc-800 group-last:border-0 text-right text-sm text-zinc-600 dark:text-zinc-400 font-mono"
+                      >
+                        {{ sub.total_marks }}
+                      </td>
+                      <td
+                        class="py-4 border-b border-zinc-50 dark:border-zinc-800 group-last:border-0 text-center"
+                      >
+                        <span
+                          class="text-xs font-medium px-2 py-1 rounded bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300 border border-zinc-200 dark:border-zinc-700"
+                          >{{ sub.final_grade }}</span
+                        >
+                      </td>
+                      <td
+                        class="py-4 border-b border-zinc-50 dark:border-zinc-800 group-last:border-0 text-right text-sm font-medium text-zinc-800 dark:text-zinc-200"
+                      >
+                        {{ sub.credit_points }}
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div
+                class="p-8 bg-zinc-50/50 dark:bg-zinc-800/50 border-t border-zinc-50 dark:border-zinc-800 flex justify-end"
+              >
+                <button
+                  onclick="window.print()"
+                  class="bg-zinc-900 dark:bg-white hover:bg-black dark:hover:bg-zinc-200 text-white dark:text-zinc-900 px-6 py-2.5 rounded-full text-sm font-medium transition-transform active:scale-95 shadow-lg shadow-zinc-200 dark:shadow-none"
+                >
+                  Print Report
+                </button>
+              </div>
+            </div>
+          </transition>
+        </div>
+      </transition>
+    </div>
+
+    <script>
+      const { createApp } = Vue;
+
+      createApp({
+        data() {
+          return {
+            loading: true,
+            error: null,
+            rawSearch: "",
+            debouncedSearch: "",
+            filterStatus: "all",
+            selectedItem: null,
+            studentData: [],
+            showDropdown: false,
+            isDark: false,
+            displayLimit: 24, // Optimized: Only render 24 items initially
+            searchTimer: null,
+          };
+        },
+        mounted() {
+          const storedTheme = localStorage.getItem("theme");
+          if (
+            storedTheme === "dark" ||
+            (!storedTheme &&
+              window.matchMedia("(prefers-color-scheme: dark)").matches)
+          ) {
+            this.isDark = true;
+            document.documentElement.classList.add("dark");
+          }
+
+          document.addEventListener("click", this.handleClickOutside);
+
+          fetch("data.json")
+            .then((res) => {
+              if (!res.ok) throw new Error("Failed to load data.json");
+              return res.json();
+            })
+            .then((data) => {
+              const optimizedData = data.students.map((item) => {
+                item._searchStr = (
+                  item.student.name +
+                  " " +
+                  item.student.seat_no
+                ).toLowerCase();
+                return item;
+              });
+
+              this.studentData = Object.freeze(optimizedData);
+              this.loading = false;
+            })
+            .catch((err) => {
+              this.error = err.message;
+              this.loading = false;
+            });
+        },
+        beforeUnmount() {
+          document.removeEventListener("click", this.handleClickOutside);
+        },
+        computed: {
+          filteredList() {
+            if (!this.studentData) return [];
+
+            const term = this.debouncedSearch.trim();
+            const status = this.filterStatus;
+
+            if (!term && status === "all") return this.studentData;
+
+            return this.studentData.filter((item) => {
+              const matchesSearch = !term || item._searchStr.includes(term);
+              const matchesFilter =
+                status === "all" || item.student.result_status === status;
+              return matchesSearch && matchesFilter;
+            });
+          },
+
+          displayedList() {
+            return this.filteredList.slice(0, this.displayLimit);
+          },
+        },
+        methods: {
+          handleInput() {
+            clearTimeout(this.searchTimer);
+            this.searchTimer = setTimeout(() => {
+              this.debouncedSearch = this.rawSearch.toLowerCase();
+              this.displayLimit = 24;
+            }, 300);
+          },
+          loadMore() {
+            this.displayLimit += 24;
+          },
+          openModal(item) {
+            this.selectedItem = item;
+          },
+          selectFilter(status) {
+            this.filterStatus = status;
+            this.showDropdown = false;
+            this.displayLimit = 24;
+          },
+          handleClickOutside(event) {
+            if (
+              this.$refs.dropdownRef &&
+              !this.$refs.dropdownRef.contains(event.target)
+            ) {
+              this.showDropdown = false;
+            }
+          },
+          toggleTheme() {
+            this.isDark = !this.isDark;
+            if (this.isDark) {
+              document.documentElement.classList.add("dark");
+              localStorage.setItem("theme", "dark");
+            } else {
+              document.documentElement.classList.remove("dark");
+              localStorage.setItem("theme", "light");
+            }
+          },
+        },
+      }).mount("#app");
+    </script>
+  </body>
+</html>
